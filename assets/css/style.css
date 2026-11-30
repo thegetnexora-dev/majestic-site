@@ -329,10 +329,13 @@
 }
 .nav-mobile.is-open { display: flex; }
 
-@media (max-width: 860px) {
+@media (max-width: 1080px) {
   .nav { display: none; }
   .menu-toggle { display: flex; }
   .header__actions .btn--primary { display: none; }
+}
+@media (max-width: 1080px) and (min-width: 600px) {
+  .header__actions .btn--primary { display: inline-flex; }
 }
 
 /* =========================================================
@@ -694,3 +697,4 @@
 @media (max-width: 1360px) { .header-call { display: none; } }
 .brand__text { white-space: nowrap; }
 .brand { flex-shrink: 0; }
+@media (max-width: 1240px) { .nav { gap: var(--space-5); } }
