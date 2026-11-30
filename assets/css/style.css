@@ -699,3 +699,10 @@
 .header__actions .btn { white-space: nowrap; }
 .nav { min-width: 0; }
 @media (max-width: 1200px) and (min-width: 700px) { .header__actions .btn--primary { display: inline-flex; } }
+.systems-collection { margin-top: 3rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; border-bottom: 1px solid var(--color-divider); padding-bottom: .75rem; }
+.systems-collection__title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; }
+.systems-collection__text { color: var(--color-text-muted); font-size: .95rem; }
+.systems-grid { margin-top: 1.5rem; }
+.systems-card__media { aspect-ratio: 4 / 3; background: #eceae6; }
+.gallery-grid { grid-auto-rows: auto; }
+.gallery-item { aspect-ratio: 4 / 3; }
