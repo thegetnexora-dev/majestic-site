@@ -691,4 +691,6 @@
 .hurmar-card:hover .hurmar-card__media img { transform: scale(1.05); }
 
 .header-call { white-space: nowrap; }
-@media (max-width: 1100px) { .header-call { display: none; } }
+@media (max-width: 1360px) { .header-call { display: none; } }
+.brand__text { white-space: nowrap; }
+.brand { flex-shrink: 0; }
