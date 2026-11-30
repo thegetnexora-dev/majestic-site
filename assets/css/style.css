@@ -329,13 +329,10 @@
 }
 .nav-mobile.is-open { display: flex; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1200px) {
   .nav { display: none; }
   .menu-toggle { display: flex; }
   .header__actions .btn--primary { display: none; }
-}
-@media (max-width: 1080px) and (min-width: 600px) {
-  .header__actions .btn--primary { display: inline-flex; }
 }
 
 /* =========================================================
@@ -698,3 +695,7 @@
 .brand__text { white-space: nowrap; }
 .brand { flex-shrink: 0; }
 @media (max-width: 1240px) { .nav { gap: var(--space-5); } }
+.header__actions { flex-shrink: 0; }
+.header__actions .btn { white-space: nowrap; }
+.nav { min-width: 0; }
+@media (max-width: 1200px) and (min-width: 700px) { .header__actions .btn--primary { display: inline-flex; } }
